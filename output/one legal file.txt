@@ -1,0 +1,2 @@
+finish file testi.as successfully
+finished reading all the files

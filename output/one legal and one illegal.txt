@@ -1,0 +1,6 @@
+cannot start line with that expression in file test1.as at line 3
+ERROR: file test1.as line 5 - there is no comma between the operands
+ERROR: file test1.as line 5 - this opcode required 2 operands and there are less
+ERROR: file test1.as line 15 - this opcode required 1 operand and there are none
+finish file testi.as successfully
+finished reading all the files
